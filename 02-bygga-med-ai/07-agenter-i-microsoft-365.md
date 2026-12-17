@@ -11,12 +11,6 @@ vill bygga agenter direkt där. Idén är densamma som i din kod:
 | Verktyg som koden kör | **Åtgärder** och **connectors** (kopplingar till andra system) |
 | Testfall | Testa i **Try it** eller testpanelen |
 
-> **Läraren kontrollerar åtkomsten.** Vad du kan göra beror på vilka
-> licenser skolan eller företaget har och vad IT-administratören har slagit
-> på. Logga inte in med ett företagskonto utan lov, och lägg aldrig in
-> riktig företagsdata i en övningsagent. Har du ingen åtkomst kan du läsa
-> kapitlet och planera agenten på papper.
-
 ## Verktygen
 
 Microsoft byter namn ofta. Så här heter det i november 2026:
