@@ -20,28 +20,6 @@ Planera demon i [mallen](mallar/demo.md).
 Var ärlig om begränsningarna. Ett företag litar mer på en grupp som berättar vad
 som inte fungerar än på en som säger att allt fungerar.
 
-## Förberedelse
-
-- Öva hela demon minst en gång med tidtagning.
-- Bestäm vem som säger vad och vem som sköter datorn.
-- Ha testdatan och instruktionen klara. Börja inte leta efter filer under demon.
-- Kontrollera att nyckeln fungerar samma dag, och att ni kör mot rätt driftalternativ.
-- Stäng chatt, mejl och flikar som inte ska synas på skärmen.
-- Visa bara data som företaget har godkänt att ni visar, särskilt om fler än
-  kontaktpersonen är med.
-
-## Reservplan
-
-Något krånglar nästan alltid. Förbered det här:
-
-- **Nätet eller API:t fungerar inte:** ha ett sparat resultat (`resultat.md`) och
-  skärmbilder eller en kort skärminspelning av en lyckad körning. Säg som det är:
-  "Tjänsten svarar inte just nu, så vi visar en körning vi gjorde i går."
-- **Modellen svarar långsamt:** starta körningen och berätta om testresultaten
-  medan ni väntar.
-- **Modellen svarar fel:** bra tillfälle att visa varför en människa granskar. Visa
-  hur felet hade upptäckts.
-- **Lokal modell:** kör den på datorn ni visar på, så behövs inget nät.
 
 ## Frågor att vänta sig
 
@@ -53,8 +31,3 @@ Något krånglar nästan alltid. Förbered det här:
 - Fungerar den med våra riktiga data, och med mer data?
 
 Vet ni inte svaret: säg det, och lova att återkomma.
-
-## Efter demon
-
-Skriv en kort reflektion i gruppens repo: vad företaget tyckte, vad ni skulle göra
-annorlunda och vad ni lärde er. Radera företagets data enligt utredningen.

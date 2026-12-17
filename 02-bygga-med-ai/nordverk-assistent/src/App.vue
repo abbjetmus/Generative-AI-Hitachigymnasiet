@@ -1,4 +1,6 @@
 <script setup>
+import Manadsrapport from './Manadsrapport.vue'
+import FragaManualen from './FragaManualen.vue'
 import { ref } from 'vue'
 import { chatta } from './ai.js'
 import { manualer, serviceprotokoll, kundarenden } from './nordverk.js'
@@ -24,9 +26,9 @@ async function skicka() {
       Inläst: {{ manualer.length }} manualer, {{ serviceprotokoll.length }} serviceprotokoll
       och {{ kundarenden.length }} kundärenden.
     </p>
-
+    <FragaManualen />
     <!-- Här lägger du till komponenterna du bygger i kapitel 1–5. -->
-
+    <Manadsrapport />
     <h2>Fråga assistenten</h2>
     <form @submit.prevent="skicka">
       <input v-model="fraga" placeholder="Skriv en fråga" />
@@ -44,14 +46,17 @@ body {
   margin: 2rem auto;
   padding: 0 1rem;
 }
+
 section {
   border-top: 1px solid #ccc;
   margin-top: 2rem;
 }
+
 form {
   display: flex;
   gap: 0.5rem;
 }
+
 input,
 textarea,
 select {
@@ -59,12 +64,14 @@ select {
   padding: 0.5rem;
   font: inherit;
 }
+
 pre {
   background: #f4f4f4;
   padding: 1rem;
   overflow-x: auto;
   white-space: pre-wrap;
 }
+
 .logg {
   font-family: monospace;
   font-size: 0.9rem;

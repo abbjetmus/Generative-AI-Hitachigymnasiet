@@ -5,22 +5,17 @@ Innan ni bygger något ska ni förstå vad företaget behöver och hur känslig 
 byggas på ett annat sätt än företaget tänkt sig, eller inte alls. Det är också
 ett bra resultat.
 
-Ni skriver utredningen i [mallen](mallar/utredning.md). Den ska bli några sidor,
-inte mer. Läraren godkänner utredningen innan ni får företagets testdata.
+Ni skriver utredningen i [mallen](mallar/utredning.md). Visa utredningen till läraren (Jeton).
 
-💡 Öva först på ett av [exempelcasen](exempelcase/).
+💡 Om ni önskar öva först på ett av [exempelcasen](exempelcase/).
 
 ## Steg 1 – Förstå caset
-
-Läraren skickar formuläret [Case från företaget](mallar/case-fran-foretaget.md)
-till företaget. När ni får tillbaka det: skriv **med egna ord** i några meningar
-vad företaget gör idag, vad problemet är och vad de vill ha.
 
 ⚠️ Skilj på **problemet** och **önskemålet**. Företaget kan skriva "vi vill ha en
 AI som rangordnar ansökningar" när problemet är "vi hinner inte läsa alla
 ansökningar". Det finns ofta fler sätt att lösa problemet.
 
-Skriv också vilka som påverkas av lösningen: de som ska använda den, de som får
+Vilka som påverkas av lösningen: de som ska använda den, de som får
 resultatet och de som **datan handlar om**. De sista är sällan med på mötet.
 
 ## Steg 2 – Gå igenom datan
@@ -145,7 +140,5 @@ i Sverige?"* eller *"Hur lång tid tar rapporten idag?"*
 
 Avsluta med er rekommendation: **bygg**, **bygg men annorlunda** (till exempel
 ett stöd för människan i stället för något som beslutar) eller **bygg inte nu**.
-
-Lämna sedan in utredningen till läraren.
 
 Nästa kapitel: [Bygga lösningen](02-bygga-losningen.md)

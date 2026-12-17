@@ -21,17 +21,6 @@ och hur man tänker när en AI-lösning görs åt ett företag
 
 ## Projektets faser
 
-Ni får inte företagets testdata förrän läraren har godkänt er utredning.
-
-```mermaid
-flowchart LR
-    L[1. Lära] --> U[2. Utreda]
-    U --> G{Läraren<br>godkänner}
-    G -- nej --> U
-    G -- ja --> B[3. Bygga]
-    B --> D[4. Demonstrera]
-```
-
 | Fas | Vad ni gör | Kapitel | Det här lämnar ni in |
 |---|---|---|---|
 | 1. Lära | Går igenom modul 01–03 och provar på ett [exempelcase](exempelcase/) | Modul 01–03 | – |
@@ -44,8 +33,7 @@ I modulen finns också ett [startprojekt](startprojekt/) i Vue,
 
 ## Arbete i grupp
 
-Ni arbetar i grupper om 3–4. Fördela rollerna. Alla skriver kod och alla ska kunna
-förklara utredningen.
+Ni arbetar i grupper om 3–4. Fördela rollerna.
 
 | Roll | Ansvarar för |
 |---|---|
@@ -54,9 +42,8 @@ förklara utredningen.
 | Utvecklingsansvarig | Att koden fungerar och att repot är i ordning |
 | Testansvarig | Testplanen och testprotokollet |
 
-**En nyckel per grupp.** Gruppen får en nyckel till AI-tjänsten av läraren. Den
-ligger i `.env` och skickas aldrig i chatt, mejl eller på GitHub. Tror ni att
-nyckeln har läckt: säg till läraren, så byts den.
+**En nyckel per grupp.** Gruppen får en nyckel till AI-tjänsten. Den
+ligger i `.env` och skickas aldrig i chatt, mejl eller på GitHub.
 
 ## Regler för företagets data
 
@@ -70,8 +57,6 @@ nyckeln har läckt: säg till läraren, så byts den.
    Copilot eller liknande när ni ber om hjälp med koden.
 4. **Bara det som behövs.** Ta bort namn och andra personuppgifter när det går.
 5. **Radera efteråt**, om inte företaget har sagt något annat.
-
-Har något gått fel: säg till läraren direkt.
 
 ## Bedömning
 
