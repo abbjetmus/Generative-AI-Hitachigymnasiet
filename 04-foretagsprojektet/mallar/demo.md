@@ -13,18 +13,6 @@ Datum och plats: · Från företaget kommer:
 | 5. Begränsningar | 1–2 min | | |
 | 6. Nästa steg | 1 min | | |
 
-## Förberedelse
-
-- [ ] Övat hela demon med tidtagning
-- [ ] Testdata och instruktion klara
-- [ ] Nyckeln och rätt driftalternativ kontrollerade samma dag
-- [ ] Bara data som företaget godkänt syns
-
-## Reservplan
-
-- Om nätet eller API:t inte fungerar:
-- Om modellen svarar fel:
-
 ## Frågor vi tror kommer, och våra svar
 
 1.
